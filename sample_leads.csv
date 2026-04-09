@@ -1,0 +1,8 @@
+Date,Lead Name,Email,Phone Number,Campaign Name,Platform,Lead Source,Lead Status
+2024-03-01,Rahul Sharma,rahul@gmail.com,9876543210,Summer Sale,Instagram,Website ad,New
+2024-03-01,Anjali Gupta,anjali@gmail.com,9123456780,Spring Collection,Facebook,Lead Form,Contacted
+2024-03-02,Amit Kumar,amit@gmail.com,9988776655,Summer Sale,Instagram,Website ad,Interested
+2024-03-02,Test User,test@example.com,1234567890,Spring Collection,Facebook,Test Source,New
+2024-03-03,Suresh Raina,suresh@gmail.com,9999999999,Summer Sale,Instagram,Website ad,Invalid
+2024-03-03,Duplicate Lead,rahul@gmail.com,9876543210,Summer Sale,Instagram,Website ad,New
+2024-03-04,Priyanka Jha,priyanka@gmail.com,9000000001,Summer Sale,Instagram,Website ad,Converted
